@@ -4,7 +4,7 @@
     .fingerprint = 0x3b51884690219cb9,
     .dependencies = .{
         .libtailscale = .{
-            .url = "https://github.com/tailscale/libtailscale/archive/refs/heads/main.tar.gz",
+            .url = "https://github.com/tailscale/libtailscale/archive/5e89501def80a6579ca5d0f9a02f336be62b8f2e.tar.gz",
             .hash = "N-V-__8AANXOBADuwYgoLmKyiTyXpGtZ8hUt0Qn9AgxjfGy9",
         },
     },

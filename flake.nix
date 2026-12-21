@@ -58,7 +58,7 @@
           packages = [
             zigpkgs."0.16.0"
             pkgs.git
-            pkgs.go
+            pkgs.go_1_26
           ];
           env = [
             {
